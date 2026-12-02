@@ -52,7 +52,7 @@ content:
           label: "Jahr"
           type: string
         - name: venue
-          label: "Ort / Stadt"
+          label: "Ausstellungsort / Stadt"
           type: string
 
 
