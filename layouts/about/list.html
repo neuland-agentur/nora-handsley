@@ -17,6 +17,14 @@
         <div>
           <h2>{{.Title}}</h2>
           {{.Content}}
+          <ul class="about-entries">
+            {{ range .Params.items }}
+            <li>
+              <span class="about-entries-year">{{ .year }}</span> {{ .venue }}
+              {{ .publication }} {{ .name }}
+            </li>
+            {{ end }}
+          </ul>
         </div>
         {{end}} {{end}}
         <!-- <svg

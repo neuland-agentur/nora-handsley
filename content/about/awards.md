@@ -1,5 +1,6 @@
 ---
 title: Awards
+order: 2
 items:
   - year: "2024"
     name: "Deutscher Jugendfotopreis "

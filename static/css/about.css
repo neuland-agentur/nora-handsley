@@ -33,7 +33,17 @@ main {
   line-height: 1.7;
   max-width: 75ch;
 }
-
+.about-entries li {
+  font-size: 1rem;
+  display: list-item;
+  padding-bottom: 1rem;
+}
+.about-entries-year {
+  display: inline-block;
+  white-space: nowrap;
+  padding-right: 1.5rem;
+  width: 5rem;
+}
 main div h2 {
   text-transform: uppercase;
   margin-bottom: 1rem;
