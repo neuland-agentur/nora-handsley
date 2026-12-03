@@ -38,6 +38,11 @@ content:
     type: file
     path: content/about/exhibitions.md
     fields:
+      - name: order
+        type: number 
+        required: true 
+        hidden: true 
+        readonly: true
       - name: title
         label: "Titel"
         type: string
