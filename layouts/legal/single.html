@@ -1,8 +1,11 @@
 <html>
   <head>
     {{ partial "head.html" . }}
+    <link rel="stylesheet" href="/css/legal.css" />
   </head>
   <body>
-    <div id="legal">{{ .Content }}</div>
+    <main>
+      <div id="legal">{{ .Content }}</div>
+    </main>
   </body>
 </html>
