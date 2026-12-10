@@ -1,10 +1,11 @@
 <html>
-    <head>
-        {{ partial "head.html" . }}
-    </head>
-    <body>
-       <div id="legal">🖕</div>
-    </body>
+  <head>
+    {{ partial "head.html" . }}
+    <link rel="stylesheet" href="/css/legal.css" />
+  </head>
+  <body>
+    <main>
+      <div id="legal">{{ .Content }}</div>
+    </main>
+  </body>
 </html>
-
-

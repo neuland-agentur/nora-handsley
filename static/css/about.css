@@ -69,15 +69,7 @@ td:first-child {
   font-size: 1rem;
   flex: 0 0 15%;
 }
-/*
-#svg1 {
-  position: fixed;
-  bottom: 72px;
-  right: 72px;
-  width: 180px;
-  height: 180px;
-  transform: rotate(-8deg);
-}*/
+
 .postit {
   max-width: 100%;
   height: auto;
@@ -145,4 +137,8 @@ td:first-child {
     position: initial;
     max-width: 90%;
   }
+}
+.contact-link .icon {
+  width: 1em;
+  height: 1em;
 }
