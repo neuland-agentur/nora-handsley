@@ -152,5 +152,5 @@ content:
         default: true
         description: "Dieses Feld schaltet Projekte on oder offline. Häkchen gesetzt = Projekt ist auf der Website nicht sichtbar."
       - name: infotext
-        label: "Infotext Projekte"
+        label: "Infotext für das Projekt"
         type: text
