@@ -119,4 +119,38 @@ content:
         - name: publication
           label: "Magazin"
           type: string
-
+          
+  - name: projects
+    label: "Projekte"
+    type: collection
+    path: content/projects
+    filename: '{primary}/index.md'
+    exclude: [_index.md]
+    fields:
+      - name: title
+        label: "Titel"
+        required: true
+        type: string
+      - name: year
+        label: "Jahr"
+        type: string
+      - name: layout
+        type: string
+        hidden: true
+        default: projects
+      - name: posterindex
+        type: number
+        hidden: true
+        default: 1
+      - name: weight
+        label: "Reihenfolge"
+        type: number
+        description: "Dieses Feld legt die Reihenfolge der angezeigten Projekte fest. Kleinere Zahl = weiter oben."
+      - name: draft
+        label: "Projekte offline"
+        type: boolean
+        default: true
+        description: "Dieses Feld schaltet Projekte on oder offline. Häkchen gesetzt = Projekt ist auf der Website nicht sichtbar."
+      - name: infotext
+        label: "Infotext Projekte"
+        type: text
