@@ -1,4 +1,6 @@
-media: media
+media:
+  input: content/projects
+  output: /projects
 content:
   - name: legal
     label: "Impressum und Datenschutz"
