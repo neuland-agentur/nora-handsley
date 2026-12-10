@@ -2,6 +2,7 @@
 layout: projects
 title: ongoing Pissed
 year: 2025
-mainImg: ./hd/1.jpeg
+posterindex: 1
 draft: True
+weight: 6
 ---

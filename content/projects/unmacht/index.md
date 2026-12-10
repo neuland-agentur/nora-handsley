@@ -2,12 +2,7 @@
 layout: projects
 title: Unmacht
 year: 2024
-mainImg: ./hd/ansicht2.jpeg
+posterindex: 1
 draft: True
+weight: 5
 ---
-- ![](./sd/ansicht1.jpeg)
-- ![](./sd/ansicht2.jpeg)
-
-
-
-

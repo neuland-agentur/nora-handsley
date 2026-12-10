@@ -27,8 +27,11 @@
             data-sd="{{ $sd.RelPermalink }}"
           />
         </li>
-        {{ end }} {{ end }}
-        <li>{{.Content}}</li>
+        {{ end }} {{ end }} {{ with .Params.infotext }}
+        <li>
+          <div class="textSlide" data-text="{{ . }}">Info</div>
+        </li>
+        {{ end }}
       </ul>
     </aside>
     <main>
