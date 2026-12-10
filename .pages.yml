@@ -1,7 +1,7 @@
 media: media
 content:
   - name: legal
-    label: "Legal Page"
+    label: "Impressum und Datenschutz"
     type: file
     path: content/legal/index.md
     fields: 
