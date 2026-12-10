@@ -146,9 +146,9 @@ content:
         hidden: true
         default: 1
       - name: weight
-        label: "Reihenfolge"
+        label: "Reihenfolge Projektübersicht"
         type: number
-        description: "Dieses Feld legt die Reihenfolge der angezeigten Projekte fest. Kleinere Zahl = weiter oben."
+        description: "Legt die Reihenfolge der Projekte auf der Index-Seite fest. Kleinere Zahl = weiter oben. Die Reihenfolge der Fotos innerhalb eines Projekts ergibt sich aus der Nummerierung in den Dateinamen (1, 2, 3 …)."
       - name: draft
         label: "Projekte offline"
         type: boolean
