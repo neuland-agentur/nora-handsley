@@ -1,0 +1,159 @@
+media:
+  input: content/projects
+  output: /projects
+  categories: [image]
+content:
+  - name: legal
+    label: "Impressum und Datenschutz"
+    type: file
+    path: content/legal/index.md
+    fields: 
+      - name: title 
+        type: string 
+        required: true 
+        readonly: true
+      - name: layout
+        type: string 
+        required: true 
+        hidden: true 
+        readonly: true
+      - name: body
+        type: rich-text
+        required: true
+
+  - name: about-cv
+    label: "About – CV"
+    type: file
+    path: content/about/cv.md
+    fields:
+      - name: bio
+        type: boolean
+        required: true 
+        hidden: true 
+        readonly: true
+      - name: title
+        label: "Titel"
+        type: string
+        default: "CV"
+        readonly: true
+      - name: body
+        label: "Inhalt"
+        type: rich-text
+        required: true
+
+  - name: about-exhibitions
+    label: "About – Exhibitions"
+    type: file
+    path: content/about/exhibitions.md
+    fields:
+      - name: order
+        type: number 
+        required: true 
+        hidden: true 
+        readonly: true
+      - name: title
+        label: "Titel"
+        type: string
+        default: "Exhibitions"
+        readonly: true
+      - name: items
+        label: "Inhalt"
+        type: object
+        list: true
+        fields:
+        - name: year
+          label: "Jahr"
+          type: string
+        - name: venue
+          label: "Ausstellungsort / Stadt"
+          type: string
+
+
+  - name: about-awards
+    label: "About – Awards"
+    type: file
+    path: content/about/awards.md
+    fields:
+      - name: order
+        type: number 
+        required: true 
+        hidden: true 
+        readonly: true
+      - name: title
+        label: "Titel"
+        type: string
+        default: "Awards"
+        readonly: true
+      - name: items
+        label: "Inhalt"
+        type: object
+        list: true
+        fields:
+        - name: year
+          label: "Jahr"
+          type: string
+        - name: name
+          label: "Name"
+          type: string
+
+  - name: about-print
+    label: "About – Publications"
+    type: file
+    path: content/about/print.md
+    fields:
+      - name: order
+        type: number 
+        required: true 
+        hidden: true 
+        readonly: true
+      - name: title
+        label: "Titel"
+        type: string
+        default: "Publications"
+        readonly: true
+      - name: items
+        label: "Inhalt"
+        type: object
+        list: true
+        fields:
+        - name: year
+          label: "Jahr"
+          type: string
+        - name: publication
+          label: "Magazin"
+          type: string
+          
+  - name: projects
+    label: "Projekte"
+    type: collection
+    path: content/projects
+    filename: '{primary}/index.md'
+    exclude: [_index.md]
+    fields:
+      - name: title
+        label: "Titel"
+        required: true
+        type: string
+      - name: year
+        label: "Jahr"
+        type: string
+      - name: layout
+        type: string
+        hidden: true
+        default: projects
+      - name: posterindex
+        type: number
+        hidden: true
+        default: 1
+      - name: weight
+        label: "Reihenfolge Projektübersicht"
+        type: number
+        description: "Legt die Reihenfolge der Projekte auf der Index-Seite fest. Kleinere Zahl = weiter oben. Die Reihenfolge der Fotos innerhalb eines Projekts ergibt sich aus der Nummerierung in den Dateinamen (1, 2, 3 …)."
+      - name: draft
+        label: "Projekte offline"
+        type: boolean
+        default: true
+        description: "Dieses Feld schaltet Projekte on oder offline. Häkchen gesetzt = Projekt ist auf der Website nicht sichtbar."
+      - name: infotext
+        label: "Infotext für das Projekt"
+        type: text
