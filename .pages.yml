@@ -169,7 +169,8 @@ content:
       - name: images
         label: "Images Landing Page"
         type: object
-        list: true
+        list:
+         min: 1
         fields:
           - name: source
             label: "Dateiname"
