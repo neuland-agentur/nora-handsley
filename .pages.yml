@@ -157,3 +157,26 @@ content:
       - name: infotext
         label: "Infotext für das Projekt"
         type: text
+
+  - name: landing-page
+    label: "Landing Page"
+    type: file
+    path: content/_index.md
+    fields:
+      - name: title
+        type: string
+        hidden: true
+      - name: images
+        label: "Images Landing Page"
+        type: object
+        list: true
+        fields:
+          - name: source
+            label: "Dateiname"
+            type: string
+          - name: class
+            label: "Rahmen / Format"
+            type: string
+          - name: link
+            label: "Link zum Projekt"
+            type: string
