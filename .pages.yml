@@ -1,7 +1,14 @@
 media:
-  input: content/projects
-  output: /projects
-  categories: [image]
+  - name: projects
+    label: "Projekte"
+    input: content/projects
+    output: /projects
+    categories: [image]
+  - name: landing
+    label: "Startseite"
+    input: static/img/landingPagePics
+    output: /img/landingPagePics
+    categories: [image]
 content:
   - name: legal
     label: "Impressum und Datenschutz"
