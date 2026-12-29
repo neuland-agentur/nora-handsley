@@ -91,7 +91,4 @@ images:
   - source: /img/landingPagePics/30.png
     class: no-border landscape
     link: projects/goodluckaroundeveryturn
-  - source: /img/landingPagePics/scrapbook13.png
-    class: no-border landscape
-    link: projects/diary
 ---
