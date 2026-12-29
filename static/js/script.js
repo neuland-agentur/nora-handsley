@@ -1,4 +1,3 @@
-const root = "./img/landingPagePics/";
 const timer = 2500;
 
 let images = JSON.parse(document.getElementById("link").dataset.images);
@@ -34,10 +33,10 @@ function setImage(noRecursion) {
   n++;
   imageIndex = n % images.length;
   if (flag) {
-    image1.src = root + images[imageIndex].source;
+    image1.src = images[imageIndex].source;
     flag = false;
   } else {
-    image2.src = root + images[imageIndex].source;
+    image2.src = images[imageIndex].source;
     flag = true;
   }
   if (!noRecursion) {
