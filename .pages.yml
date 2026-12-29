@@ -186,7 +186,15 @@ content:
               media: landing
           - name: class
             label: "Rahmen / Format"
-            type: string
+            type: select
+            options:
+              values:
+                - value: "border landscape"
+                  label: "Mit Rahmen, Querformat"
+                - value: "no-border landscape"
+                  label: "Ohne Rahmen, Querformat"
+                - value: "border portrait"
+                  label: "Mit Rahmen, Hochformat"
           - name: link
             label: "Link zum Projekt"
             type: string
