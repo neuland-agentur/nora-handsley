@@ -180,8 +180,10 @@ content:
          min: 1
         fields:
           - name: source
-            label: "Dateiname"
-            type: string
+            label: "Bild"
+            type: image
+            options:
+              media: landing
           - name: class
             label: "Rahmen / Format"
             type: string
